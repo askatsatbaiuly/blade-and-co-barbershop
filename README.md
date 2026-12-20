@@ -6,8 +6,8 @@ Web application for the **BLADE & CO.** barbershop built for the *Fundamentals o
 
 | Member | Page | JS Features (Midterm 2) | Backend / DB (Final) |
 | :--- | :--- | :--- | :--- |
-| Member 1 (add name) | `index.html` (Home + Booking Form) | R1 Burger menu, R4 Form validation | `bookings` table, `POST/GET /api/bookings` |
-| Member 2 (add name) | `services.html` (Services + Filter) | R2 Dark/light theme, R3 Cards from DB with filter | `services` table, `GET/POST/DELETE /api/services` |
+| Member 1 (Satbaiuly Askhat) | `index.html` (Home + Booking Form) | R1 Burger menu, R4 Form validation | `bookings` table, `POST/GET /api/bookings` |
+| Member 2 (Smatulla Adilzhan) | `services.html` (Services + Filter) | R2 Dark/light theme, R3 Cards from DB with filter | `services` table, `GET/POST/DELETE /api/services` |
 
 ## Fixes Table
 
