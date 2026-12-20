@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel — BLADE &amp; CO.</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/admin.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">BLADE &amp; CO. (Admin)</a>
+            <nav class="nav" id="main-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+            </nav>
+            <div class="header-actions">
+                <button type="button" id="theme-toggle" class="btn-icon">Theme</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h1>Barbershop Admin Panel</h1>
+
+        <section class="admin-block">
+            <h2>1. Add New Service</h2>
+            <form id="add-service-form" class="admin-form">
+                <input type="text" id="new-name" placeholder="Service name" required>
+                <select id="new-category" required>
+                    <option value="haircut">Haircuts (haircut)</option>
+                    <option value="beard">Beard (beard)</option>
+                    <option value="combo">Combo (combo)</option>
+                    <option value="care">Care (care)</option>
+                </select>
+                <input type="number" id="new-price" placeholder="Price (KZT)" min="1" required>
+                <input type="number" id="new-duration" placeholder="Minutes" min="1" required>
+                <input type="text" id="new-description" placeholder="Short description">
+                <button type="submit" class="btn btn-primary">Add Service</button>
+            </form>
+            <p id="add-status"></p>
+        </section>
+
+        <section class="admin-block">
+            <h2>2. Services List</h2>
+            <div id="admin-services-list" class="admin-list"></div>
+        </section>
+
+        <section class="admin-block">
+            <h2>3. Visitor Bookings</h2>
+            <div id="admin-bookings-list" class="admin-list"></div>
+        </section>
+    </main>
+</body>
+</html>

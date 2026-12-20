@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services — BLADE &amp; CO.</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/services.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">BLADE &amp; CO.</a>
+            <nav class="nav" id="main-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link active">Services</a>
+            </nav>
+            <div class="header-actions">
+                <button type="button" id="theme-toggle" class="btn-icon" aria-label="Toggle theme">Theme</button>
+                <button type="button" id="burger-btn" class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head section">
+            <div class="container">
+                <h1>Our Services</h1>
+                <div class="controls-bar">
+                    <input type="search" id="search-input" placeholder="Search services..." aria-label="Search services">
+                    <div class="filter-buttons" id="filter-buttons">
+                        <button type="button" class="filter-btn active" data-category="all">All</button>
+                        <button type="button" class="filter-btn" data-category="haircut">Haircuts</button>
+                        <button type="button" class="filter-btn" data-category="beard">Beard</button>
+                        <button type="button" class="filter-btn" data-category="combo">Combo</button>
+                        <button type="button" class="filter-btn" data-category="care">Care</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog-section section">
+            <div class="container">
+                <p id="services-status" aria-live="polite">Loading...</p>
+                <div class="cards-grid" id="services-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>BLADE &amp; CO.</h3>
+                <p>42 Abay Ave, Almaty</p>
+                <p>+7 (727) 000-00-00</p>
+            </div>
+            <div>
+                <h3>Navigation</h3>
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+            </div>
+            <div>
+                <h3>Social</h3>
+                <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://t.me" target="_blank" rel="noopener">Telegram</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 BLADE &amp; CO. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLADE &amp; CO. — Barbershop</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/home.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">BLADE &amp; CO.</a>
+            <nav class="nav" id="main-nav">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+            </nav>
+            <div class="header-actions">
+                <button type="button" id="theme-toggle" class="btn-icon" aria-label="Toggle theme">Theme</button>
+                <button type="button" id="burger-btn" class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Precision Cuts &amp; Classic Grooming</h1>
+                <p>A modern barbershop in the heart of Almaty. Sharp fades, classic scissor cuts, and hot towel shaves.</p>
+                <a href="#booking" class="btn btn-primary">Book Now</a>
+            </div>
+        </section>
+
+        <section class="about section">
+            <div class="container about-grid">
+                <article class="about-text">
+                    <h2>Why Choose Us</h2>
+                    <p>No rush, just craftsmanship. Every appointment starts with a personal consultation and finishes with a wash and professional styling.</p>
+                </article>
+                <aside class="about-hours">
+                    <h3>Opening Hours</h3>
+                    <p>Mon–Fri: 10:00 – 21:00</p>
+                    <p>Sat–Sun: 10:00 – 22:00</p>
+                    <p>42 Abay Ave, Almaty</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="booking-section section" id="booking">
+            <div class="container form-container">
+                <h2>Book an Appointment</h2>
+                <form id="booking-form" novalidate>
+                    <div class="form-group">
+                        <label for="client-name">Your Name *</label>
+                        <input type="text" id="client-name" name="client_name" placeholder="e.g., Arman">
+                        <span class="error-msg" id="err-name"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="client-phone">Phone Number *</label>
+                        <input type="tel" id="client-phone" name="phone" placeholder="+7 700 123 45 67">
+                        <span class="error-msg" id="err-phone"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="service-name">Service *</label>
+                        <select id="service-name" name="service_name">
+                            <option value="">Select a service</option>
+                            <option value="Classic Haircut">Classic Haircut</option>
+                            <option value="Skin Fade">Skin Fade</option>
+                            <option value="Beard Sculpting">Beard Sculpting</option>
+                            <option value="Full Combo: Cut & Beard">Full Combo: Cut &amp; Beard</option>
+                        </select>
+                        <span class="error-msg" id="err-service"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-date">Date *</label>
+                        <input type="date" id="booking-date" name="booking_date">
+                        <span class="error-msg" id="err-date"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="comment">Comment</label>
+                        <textarea id="comment" name="comment" rows="3" placeholder="Preferred barber or time notes"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Request</button>
+                    <p class="form-status" id="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>BLADE &amp; CO.</h3>
+                <p>42 Abay Ave, Almaty</p>
+                <p>+7 (727) 000-00-00</p>
+            </div>
+            <div>
+                <h3>Navigation</h3>
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+            </div>
+            <div>
+                <h3>Social</h3>
+                <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://t.me" target="_blank" rel="noopener">Telegram</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 BLADE &amp; CO. All rights reserved.</p>
+    </footer>
+</body>
+</html>
